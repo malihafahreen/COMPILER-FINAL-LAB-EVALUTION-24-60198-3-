@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1798047184 source:d:\books\hardcoded-table-dfa\main.cpp
+	<iostream>
+	<fstream>
+	<string>
+
